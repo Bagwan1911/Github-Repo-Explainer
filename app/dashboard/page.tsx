@@ -62,6 +62,12 @@ export default function Dashboard() {
               </div>
             </div>
 
+            {/* AI Summary card */}
+            <div className="rounded-lg border border-zinc-800 bg-zinc-900 p-6">
+              <h3 className="mb-3 text-lg font-semibold">🤖 AI Summary</h3>
+              <p className="text-zinc-400">{data.summary}</p>
+            </div>
+
             {/* File tree */}
             <div className="rounded-lg border border-zinc-800 bg-zinc-900 p-6">
               <h3 className="mb-3 text-lg font-semibold">File Structure</h3>

@@ -12,7 +12,6 @@ export default function Home() {
       alert("Pehle GitHub repo URL daalo!");
       return;
     }
-    // URL ko dashboard page pe query param ke saath bhej rahe hain
     router.push(`/dashboard?repo=${encodeURIComponent(repoUrl)}`);
   };
 
